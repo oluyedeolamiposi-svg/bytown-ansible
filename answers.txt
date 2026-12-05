@@ -1,0 +1,3 @@
+Q1: Idempotent means that running the same playbook multiple times produces the same result without making unnecessary changes. The 2nd playbok run proved it
+Q2: It failed because  the servers did not have python installed
+Q3: The reload nginx handler did not run in the second run because nothing had changed in the template

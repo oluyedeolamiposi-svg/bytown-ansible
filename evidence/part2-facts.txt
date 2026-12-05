@@ -1,0 +1,18 @@
+bytown-db1-11 | SUCCESS => {
+    "ansible_facts": {
+        "ansible_distribution_release": "bookworm"
+    },
+    "changed": false
+}
+bytown-web1-11 | SUCCESS => {
+    "ansible_facts": {
+        "ansible_distribution_release": "bookworm"
+    },
+    "changed": false
+}
+bytown-web2-11 | SUCCESS => {
+    "ansible_facts": {
+        "ansible_distribution_release": "bookworm"
+    },
+    "changed": false
+}
